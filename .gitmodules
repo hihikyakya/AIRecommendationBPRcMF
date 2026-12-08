@@ -1,0 +1,3 @@
+[submodule "AIRecommendationDecomposition"]
+	path = .agent/skills/projects/AIRecommendationDecomposition
+	url = https://github.com/hihikyakya/AIRecommendationDecomposition.git
