@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-from ..utils.util_common import (
+from ..utils.util_commons import (
     configure_matplotlib_korean,
     ensure_output_dir,
     ndcg,

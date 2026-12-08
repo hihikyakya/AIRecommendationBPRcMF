@@ -2,7 +2,7 @@ from typing import Callable, Literal
 
 import numpy as np
 
-from .util_common import evaluate_ranking
+from .util_commons import evaluate_ranking
 
 
 def _build_grouped_interactions(
