@@ -14,6 +14,6 @@
 
 - 프로젝트에서 검증자(tester)과 코드 작성자(coder)가 각자의 역할을 수행한다.
     - 검증자: 코드 작성자가 작성한 코드들을 검증한다. 
-        - 검증자는 검증한 결과 및 피드백을 .agent/skills/documantations/아래에 작성해줄것.
-        - 검증이 되는 기반문서인 .agent/skills/documantations/추천시스템_레포트_과제.md의 내용과 코드 구성이 맞는지를 확인하는게 주요 검증임.
+        - 검증자는 검증한 결과 및 피드백을 .agent/skills/documentations/아래에 작성해줄것.
+        - 검증이 되는 기반문서인 .agent/skills/documentations/추천시스템_레포트_과제.md의 내용과 코드 구성이 맞는지를 확인하는게 주요 검증임.
     - 코드 작성자: 검증자가 최대한 검증을 덜하도록 정확하게 코딩한다.
